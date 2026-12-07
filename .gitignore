@@ -1,0 +1,10 @@
+data/extracted/
+data/processed/
+.ipynb_checkpoints/
+__pycache__/
+*.parquet
+.venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
